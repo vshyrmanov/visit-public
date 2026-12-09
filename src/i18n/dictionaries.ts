@@ -43,6 +43,7 @@ const uk = {
   "errors.network": "Немає з'єднання з сервером. Перевірте, що visit-api запущений",
   "errors.unknown": "Щось пішло не так. Спробуйте ще раз",
   "errors.forbidden": "Недостатньо прав для цієї дії",
+  "errors.userProtected": "Це демо-акаунт: його не можна змінювати, деактивувати чи видаляти",
   "errors.loadFailed": "Не вдалося завантажити дані",
 
   "common.retry": "Спробувати ще раз",
@@ -356,6 +357,7 @@ const en: Record<TKey, string> = {
   "errors.network": "Can't reach the server. Check that visit-api is running",
   "errors.unknown": "Something went wrong. Please try again",
   "errors.forbidden": "You don't have permission to do this",
+  "errors.userProtected": "This is a demo account: it can't be edited, deactivated or deleted",
   "errors.loadFailed": "Couldn't load the data",
 
   "common.retry": "Try again",

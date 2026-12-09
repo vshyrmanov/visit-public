@@ -201,6 +201,7 @@ export type ApiErrorCode =
   | "NOT_FOUND"
   | "USER_NOT_FOUND"
   | "LOGIN_TAKEN"
+  | "USER_PROTECTED"
   | "PURPOSE_NOT_FOUND"
   | "PURPOSE_EXISTS"
   | "VISIT_NOT_FOUND"

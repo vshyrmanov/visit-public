@@ -1,3 +1,17 @@
+# DEMO аккаунти 
+Суперадміністратор 
+login superadmin 
+password superadmin
+
+Керівник  
+login demo_kycheryavy 
+password demo_kycheryavy
+
+Виконавець 
+login demo_ventel 
+password demo_ventel
+
+
 # ВІЗИТ / VISIT
 
 Веб-застосунок для обліку візитів клієнтів та графіка видачі документів.
